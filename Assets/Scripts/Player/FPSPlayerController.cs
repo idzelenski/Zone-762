@@ -31,7 +31,7 @@ namespace Zone762
         private void Awake()
         {
             _character = GetComponent<CharacterController>();
-            IsMobileInput = Application.isMobilePlatform || (Input.touchSupported && !Application.isEditor);
+            IsMobileInput = Application.isMobilePlatform;
         }
 
         private void Start()
