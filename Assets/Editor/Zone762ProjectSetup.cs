@@ -2,6 +2,7 @@ using System;
 using System.Linq;
 using System.Reflection;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEngine;
 using UnityEngine.Rendering;
 
@@ -30,9 +31,9 @@ namespace Zone762.EditorTools
             PlayerSettings.productName = "Zone 762";
             PlayerSettings.bundleVersion = "0.1.0";
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
-            PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.idzelenski.zone762");
-            PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.iOS, "com.idzelenski.zone762");
-            PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Standalone, "com.idzelenski.zone762");
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, "com.idzelenski.zone762");
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.iOS, "com.idzelenski.zone762");
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Standalone, "com.idzelenski.zone762");
         }
 
         private static void ConfigureUrp()
